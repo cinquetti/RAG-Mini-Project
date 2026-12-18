@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# ChromaDB - local persistent databases
+data/chroma_db/
+chroma_data/
+
+# Local source documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Generated evaluation data and results
+data/evaluation/*
+!data/evaluation/.gitkeep
+results/*
+!results/.gitkeep
